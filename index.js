@@ -118,7 +118,7 @@ function spawnGoogleJavaFormat(args, done, stdio) {
 
   args = [
     "-jar",
-    `${LOCATION}/lib/google-java-format-1.35.0-all-deps.jar`,
+    `${LOCATION}/lib/google-java-format-2.0.0-all-deps.jar`,
   ].concat(args);
 
   const filesGlob = getGlobArg(args);
