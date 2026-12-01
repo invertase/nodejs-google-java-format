@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.4.0](https://github.com/invertase/nodejs-google-java-format/compare/v2.3.0...v2.4.0) (2026-12-01)
+
+### Features
+
+* adopt upstream google-java-format [2.0.0] ([a34ed19](https://github.com/invertase/nodejs-google-java-format/commit/a34ed196ba55c362287252c52f249c41cc0c93eb))
+
 ## [2.3.0](https://github.com/invertase/nodejs-google-java-format/compare/v2.2.0...v2.3.0) (2026-07-11)
 
 ### Features
